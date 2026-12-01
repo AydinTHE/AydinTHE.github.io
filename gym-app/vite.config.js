@@ -1,0 +1,10 @@
+import { defineConfig } from 'vite';
+
+export default defineConfig({
+  base: './',
+  esbuild: { jsx: 'automatic' },
+  build: {
+    outDir: '../gym',
+    emptyOutDir: true,
+  },
+});

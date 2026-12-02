@@ -3,11 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#141615">
+    <meta name="theme-color" content="#252A32">
     <title>Aydin Akbarov | Portfolio</title>
     <style>
         * { box-sizing: border-box; }
-        body { margin: 0; min-height: 100vh; position: relative; isolation: isolate; color: #f1f3ec; background: #141615; font-family: 'Segoe UI', system-ui, sans-serif; }
+        :root {
+            color-scheme: dark;
+            --background: #252A32;
+            --surface: #303741;
+            --border: #59606B;
+            --text: #D6DADF;
+            --secondary: #C7CDD4;
+            --muted: #9BA2AC;
+        }
+        body { margin: 0; min-height: 100vh; position: relative; isolation: isolate; color: var(--text); background: var(--background); font-family: 'Segoe UI', system-ui, sans-serif; }
         body::before {
             content: '';
             position: absolute;
@@ -22,17 +31,17 @@
         main { width: min(calc(100% - 2.5rem), 54rem); margin: auto; padding: clamp(3rem, 11vw, 8rem) 0 3rem; }
         h1, h2, h3, p { margin: 0; }
         h1 { font-size: clamp(3rem, 10vw, 7.45rem); letter-spacing: -.08em; line-height: .98; font-weight: 660; }
-        .intro { margin: 1rem 0; color: #b3bcb2; font-size: clamp(1.05rem, 2.6vw, 1.34rem); }
+        .intro { margin: 1rem 0; color: var(--secondary); font-size: clamp(1.05rem, 2.6vw, 1.34rem); }
         nav { display: flex; flex-wrap: wrap; gap: .55rem 1.2rem; }
-        a { color: #d2f387; text-underline-offset: .23em; }
-        a:focus-visible { outline: 2px solid #d2f387; outline-offset: 5px; }
+        a { color: var(--text); text-underline-offset: .23em; }
+        a:focus-visible { outline: 2px solid var(--text); outline-offset: 5px; }
         section { margin-top: clamp(2.7rem, 8vw, 6rem); }
-        h2 { margin-bottom: .76rem; font-size: 1rem; font-weight: 610; color: #b3bcb2; }
-        .project { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid #394337; border-radius: .8rem; background: #20261f; }
+        h2 { margin-bottom: .76rem; font-size: 1rem; font-weight: 610; color: var(--muted); }
+        .project { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid var(--border); border-radius: .8rem; background: var(--surface); }
         .project h3 { font-size: clamp(1.45rem, 3vw, 2.05rem); letter-spacing: -.045em; }
-        .project p { margin-top: .24rem; color: #b3bcb2; line-height: 1.5; }
-        .project a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; padding: .62rem .85rem; border-radius: .55rem; background: #d2f387; color: #1e2d15; font-weight: 650; }
-        .project a:hover { background: #e1faa8; }
+        .project p { margin-top: .24rem; color: var(--secondary); line-height: 1.5; }
+        .project a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; padding: .62rem .85rem; border-radius: .55rem; background: var(--text); color: var(--background); font-weight: 650; }
+        .project a:hover { background: var(--secondary); }
         @media (max-width: 650px) {
             body::before { width: 100%; opacity: .64; }
         }
